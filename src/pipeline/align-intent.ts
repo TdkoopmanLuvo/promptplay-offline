@@ -151,13 +151,29 @@ export function alignToIdea(input: GameSpec, idea: string, summary = ""): Alignm
   const dutchStudio = t("nl", "en") === "nl";
   const english = dutchStudio && DUTCH_IDEA.test(text) && ENGLISH.test(`${s.meta.title} ${s.meta.description} ${summary}`);
   let rewroteText = false;
-  if (goalChanged || english) {
+  const wrongGoal = describesOtherGoal(`${s.meta.description} ${summary}`, s.winCondition);
+  if (goalChanged || english || wrongGoal) {
     s.meta.description = describe(s);
     if (dutchStudio && ENGLISH.test(s.meta.title)) s.meta.title = s.meta.title.replace(ENGLISH, "").replace(/\s+/gu, " ").trim() || "Arena";
     rewroteText = true;
     fixes.push("text");
   }
   return { spec: s, fixes, rewroteText };
+}
+
+/**
+ * The model's own text names a way to win that the game does not have ("last player standing" on a coin race:
+ * PromptPlay Offline, 19 Dec 2026). Such a description is replaced by one that is true, in any studio language.
+ */
+export function describesOtherGoal(text: string, w: GameSpec["winCondition"]): boolean {
+  const t = text.toLowerCase();
+  const last = /\blast (?:player|one|person)s? (?:standing|left)\b|\blaatste (?:over|die overblijft)\b|\bals laatste\b/u.test(t);
+  const exit = /\b(?:exit|escape|uitgang|ontsnap\w*)\b/u.test(t);
+  const points = /\bmost (?:points|coins)\b|\bmeeste (?:punten|munten)\b|\bzoveel mogelijk (?:punten|munten)\b/u.test(t);
+  if (last && w.type !== "last_alive") return true;
+  if (exit && w.type !== "reach_exit") return true;
+  if (points && w.type !== "most_points") return true;
+  return false;
 }
 
 /** A short, always-true description of how to win and what to watch out for. */

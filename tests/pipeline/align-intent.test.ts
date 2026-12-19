@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { alignToIdea } from "@/pipeline/align-intent";
+import { alignToIdea, describesOtherGoal } from "@/pipeline/align-intent";
 import { parseGameSpec, type GameSpec } from "@/spec/schema";
 import { hasErrors, validateSemantics } from "@/spec/semantic";
 import { EXAMPLE_SPECS } from "@/spec/examples";
@@ -117,5 +117,18 @@ describe("alignToIdea", () => {
     const a = alignToIdea(example("floor-frenzy"), "Met z'n tweeën op één toetsenbord, wie het langst blijft staan wint");
     expect(a.spec.players.controllers.filter((c) => c === "human")).toHaveLength(2);
     expect(parseGameSpec(a.spec).ok).toBe(true);
+  });
+
+  it("replaces a description that names another way to win, in English too", () => {
+    const g = example("coin-rush");
+    g.meta.description = "Catch falling fish! Last player standing or with the most points wins.";
+    const a = alignToIdea(g, "A cat catching falling fish in 40 seconds");
+    expect(a.rewroteText).toBe(true);
+    expect(a.spec.meta.description).not.toMatch(/last player standing/i);
+  });
+
+  it("keeps a description that fits the goal", () => {
+    expect(describesOtherGoal("Grab the most coins in 60 seconds.", { type: "most_points", seconds: 60, source: "pickups" })).toBe(false);
+    expect(describesOtherGoal("Find the exit before time runs out.", { type: "survive", seconds: 60 })).toBe(true);
   });
 });

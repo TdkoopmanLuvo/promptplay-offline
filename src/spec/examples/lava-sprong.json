@@ -1,0 +1,13 @@
+{
+  "specVersion": "0.1",
+  "seed": 88231,
+  "meta": { "title": "Lavasprong", "description": "De vloer zakt van buiten naar binnen weg in de lava. Spring over de gaten en blijf als laatste staan." },
+  "arena": { "width": 14, "height": 14, "initialFloor": "solid", "theme": "lava" },
+  "players": { "count": 3, "controllers": ["human", "bot", "bot"], "moveSpeed": 4, "lives": 2, "abilities": ["jump", "dash"] },
+  "events": [ { "trigger": { "every": 15 }, "warningSec": 3, "action": { "kind": "floor.collapse", "pattern": "outside_in", "fraction": 0.12 } } ],
+  "hazards": [],
+  "pickups": [ { "kind": "speed", "spawnEverySec": 10, "max": 1 } ],
+  "enemies": [],
+  "winCondition": { "type": "last_alive" },
+  "round": { "maxDurationSec": 120, "countdownSec": 3 }
+}

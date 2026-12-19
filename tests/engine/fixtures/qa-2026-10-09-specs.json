@@ -1,0 +1,1184 @@
+{
+ "C1-race": {
+  "specVersion": "0.1",
+  "seed": 849201,
+  "meta": {
+   "title": "Circuit Dashers",
+   "description": "Race around the track against two bots! Grab speed boosts and coins while leaping over track gaps to win."
+  },
+  "arena": {
+   "width": 16,
+   "height": 16,
+   "initialFloor": "rings",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 3,
+   "controllers": [
+    "human",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 5,
+   "lives": 3,
+   "abilities": [
+    "dash",
+    "jump"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "players.speed",
+     "multiplier": 1.3,
+     "durationSec": 5
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "sweeper",
+    "speed": 2,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 3,
+    "max": 6
+   },
+   {
+    "kind": "speed",
+    "spawnEverySec": 6,
+    "max": 3
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "C2-platform": {
+  "specVersion": "0.1",
+  "seed": 882026,
+  "meta": {
+   "title": "Star Hopper",
+   "description": "Leap over gaps to collect star pickups! Watch out for bouncing enemies and falling blocks."
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "rings",
+   "theme": "forest"
+  },
+  "players": {
+   "count": 1,
+   "controllers": [
+    "human"
+   ],
+   "moveSpeed": 4.5,
+   "lives": 3,
+   "abilities": [
+    "jump",
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 12
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.collapse",
+     "pattern": "random",
+     "fraction": 0.15
+    }
+   },
+   {
+    "trigger": {
+     "every": 20
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.restore",
+     "fraction": 0.3
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "falling_block",
+    "speed": 2,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 3,
+    "max": 6
+   }
+  ],
+  "enemies": [
+   {
+    "tier": "normal",
+    "behavior": "roam",
+    "target": "nearest_player",
+    "speed": 1.5,
+    "health": 1,
+    "count": 2
+   }
+  ],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "C3-adventure": {
+  "specVersion": "0.1",
+  "seed": 1337420,
+  "meta": {
+   "title": "Wizard's Dungeon Hunt",
+   "description": "Dodge the crumbling castle bricks, gather the golden keys, and grab the wizard's shields to survive!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "lava"
+  },
+  "players": {
+   "count": 4,
+   "controllers": [
+    "human",
+    "bot",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 4.5,
+   "lives": 3,
+   "abilities": [
+    "jump",
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.collapse",
+     "pattern": "random",
+     "fraction": 0.15
+    }
+   },
+   {
+    "trigger": {
+     "every": 20
+    },
+    "warningSec": 1,
+    "action": {
+     "kind": "hazard.spawn",
+     "hazard": "falling_block",
+     "count": 1
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "falling_block",
+    "speed": 2,
+    "count": 1
+   },
+   {
+    "kind": "roamer",
+    "speed": 1.5,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 3,
+    "max": 6
+   },
+   {
+    "kind": "shield",
+    "spawnEverySec": 12,
+    "max": 2
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "C4-enemies": {
+  "specVersion": "0.1",
+  "seed": 918273,
+  "meta": {
+   "title": "Slime Survival",
+   "description": "Slimes chase you around the arena. Zap them and survive for 60 seconds!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "forest"
+  },
+  "players": {
+   "count": 2,
+   "controllers": [
+    "human",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 3,
+   "abilities": [
+    "dash"
+   ],
+   "attack": {
+    "kind": "projectile",
+    "damage": 1,
+    "projectileSpeed": 11,
+    "cooldownSec": 0.4,
+    "rangeTiles": 8
+   }
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 0,
+    "action": {
+     "kind": "enemy.spawn",
+     "tier": "normal",
+     "count": 1
+    }
+   }
+  ],
+  "hazards": [],
+  "pickups": [
+   {
+    "kind": "shield",
+    "spawnEverySec": 20,
+    "max": 1
+   }
+  ],
+  "enemies": [
+   {
+    "tier": "normal",
+    "behavior": "chase",
+    "target": "human",
+    "speed": 1.8,
+    "health": 1,
+    "count": 2
+   }
+  ],
+  "winCondition": {
+   "type": "survive",
+   "seconds": 60
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "C5-difficulty": {
+  "specVersion": "0.1",
+  "seed": 12345,
+  "meta": {
+   "title": "Neon Grid Survival",
+   "description": "Survive for 60 seconds on a neon grid while dodging roamers and collecting coins."
+  },
+  "arena": {
+   "width": 12,
+   "height": 12,
+   "initialFloor": "solid",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 4,
+   "controllers": [
+    "human",
+    "bot",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 3,
+   "abilities": [
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 1,
+    "action": {
+     "kind": "hazard.spawn",
+     "hazard": "roamer",
+     "count": 1
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "roamer",
+    "speed": 2,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 5,
+    "max": 5
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "survive",
+   "seconds": 60
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "M1-harder": {
+  "specVersion": "0.1",
+  "seed": 77,
+  "meta": {
+   "title": "Coin Rush",
+   "description": "Grab more coins than everyone else in 60 seconds while the edges crumble and roamers drift around."
+  },
+  "arena": {
+   "width": 16,
+   "height": 12,
+   "initialFloor": "solid",
+   "theme": "candy"
+  },
+  "players": {
+   "count": 3,
+   "controllers": [
+    "human",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 5,
+   "lives": 2,
+   "abilities": [
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.collapse",
+     "pattern": "outside_in",
+     "fraction": 0.15
+    }
+   },
+   {
+    "trigger": {
+     "at": 30
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "hazard.spawn",
+     "hazard": "roamer",
+     "count": 1
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "roamer",
+    "speed": 3,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 2,
+    "max": 5
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "M2-add-enemies": {
+  "specVersion": "0.1",
+  "seed": 20261003,
+  "meta": {
+   "title": "Floor Frenzy",
+   "description": "Four players, one shifting floor and chasing enemies! Every 20 seconds the floor reshuffles. Last player standing wins."
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 4,
+   "controllers": [
+    "human",
+    "bot",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 1,
+   "abilities": [
+    "jump"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 20
+    },
+    "warningSec": 3,
+    "action": {
+     "kind": "floor.reshuffle",
+     "pattern": "random",
+     "safeFraction": 0.4
+    }
+   }
+  ],
+  "hazards": [],
+  "pickups": [],
+  "enemies": [
+   {
+    "tier": "normal",
+    "behavior": "chase",
+    "target": "human",
+    "speed": 1.8,
+    "health": 1,
+    "count": 2
+   }
+  ],
+  "winCondition": {
+   "type": "last_alive"
+  },
+  "round": {
+   "maxDurationSec": 180,
+   "countdownSec": 3
+  }
+ },
+ "M3-speed": {
+  "specVersion": "0.1",
+  "seed": 4242,
+  "meta": {
+   "title": "Sweeper Survival",
+   "description": "Hop over the spinning sweeper and dodge falling blocks. Survive 45 seconds together."
+  },
+  "arena": {
+   "width": 12,
+   "height": 12,
+   "initialFloor": "rings",
+   "theme": "ice"
+  },
+  "players": {
+   "count": 2,
+   "controllers": [
+    "human",
+    "human"
+   ],
+   "moveSpeed": 6,
+   "lives": 2,
+   "abilities": [
+    "jump",
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "players.speed",
+     "multiplier": 1.3,
+     "durationSec": 5
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "sweeper",
+    "speed": 2,
+    "count": 1
+   },
+   {
+    "kind": "falling_block",
+    "speed": 2,
+    "count": 2
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "shield",
+    "spawnEverySec": 10,
+    "max": 1
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "survive",
+   "seconds": 45
+  },
+  "round": {
+   "maxDurationSec": 45,
+   "countdownSec": 3
+  }
+ },
+ "M4-goal": {
+  "specVersion": "0.1",
+  "seed": 20261003,
+  "meta": {
+   "title": "Floor Frenzy",
+   "description": "Collect the most coins in 60 seconds while surviving the shifting floor!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 4,
+   "controllers": [
+    "human",
+    "bot",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 1,
+   "abilities": [
+    "jump"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 20
+    },
+    "warningSec": 3,
+    "action": {
+     "kind": "floor.reshuffle",
+     "pattern": "random",
+     "safeFraction": 0.4
+    }
+   }
+  ],
+  "hazards": [],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 3,
+    "max": 5
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "M6-chain-harder": {
+  "specVersion": "0.1",
+  "seed": 918273,
+  "meta": {
+   "title": "Slime Survival",
+   "description": "Slimes chase you around the arena. Zap them and survive for 60 seconds!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "forest"
+  },
+  "players": {
+   "count": 2,
+   "controllers": [
+    "human",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 2,
+   "abilities": [
+    "dash"
+   ],
+   "attack": {
+    "kind": "projectile",
+    "damage": 1,
+    "projectileSpeed": 11,
+    "cooldownSec": 0.4,
+    "rangeTiles": 8
+   }
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 10
+    },
+    "warningSec": 0,
+    "action": {
+     "kind": "enemy.spawn",
+     "tier": "normal",
+     "count": 1
+    }
+   }
+  ],
+  "hazards": [],
+  "pickups": [
+   {
+    "kind": "shield",
+    "spawnEverySec": 20,
+    "max": 1
+   }
+  ],
+  "enemies": [
+   {
+    "tier": "normal",
+    "behavior": "chase",
+    "target": "human",
+    "speed": 2.2,
+    "health": 1,
+    "count": 2
+   }
+  ],
+  "winCondition": {
+   "type": "survive",
+   "seconds": 60
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "R2a-unclear": {
+  "specVersion": "0.1",
+  "seed": 1337,
+  "meta": {
+   "title": "Asdf Qwerty Arena",
+   "description": "Survive the shifting floor and dodge the roamer in this mysterious arena!"
+  },
+  "arena": {
+   "width": 12,
+   "height": 12,
+   "initialFloor": "solid",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 2,
+   "controllers": [
+    "human",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 2,
+   "abilities": [
+    "jump"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.reshuffle",
+     "pattern": "random",
+     "safeFraction": 0.5
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "roamer",
+    "speed": 2,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 5,
+    "max": 3
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "last_alive"
+  },
+  "round": {
+   "maxDurationSec": 120,
+   "countdownSec": 3
+  }
+ },
+ "R2b-vague": {
+  "specVersion": "0.1",
+  "seed": 101,
+  "meta": {
+   "title": "Tile Hop",
+   "description": "Move around the neon arena and avoid falling as the floor reshuffles. Last player standing wins!"
+  },
+  "arena": {
+   "width": 12,
+   "height": 12,
+   "initialFloor": "solid",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 2,
+   "controllers": [
+    "human",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 2,
+   "abilities": [
+    "jump"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 20
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.reshuffle",
+     "pattern": "random",
+     "safeFraction": 0.5
+    }
+   }
+  ],
+  "hazards": [],
+  "pickups": [],
+  "enemies": [],
+  "winCondition": {
+   "type": "last_alive"
+  },
+  "round": {
+   "maxDurationSec": 120,
+   "countdownSec": 3
+  }
+ },
+ "R3a-long-valid": {
+  "specVersion": "0.1",
+  "seed": 1337,
+  "meta": {
+   "title": "Coin Cavern",
+   "description": "Collect the most coins in two minutes while the floor crumbles and hazards try to stop you!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 4,
+   "controllers": [
+    "human",
+    "bot",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 3,
+   "abilities": [
+    "jump",
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.collapse",
+     "pattern": "random",
+     "fraction": 0.1
+    }
+   },
+   {
+    "trigger": {
+     "every": 30
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.restore",
+     "fraction": 0.5
+    }
+   },
+   {
+    "trigger": {
+     "every": 40
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "hazard.spawn",
+     "hazard": "falling_block",
+     "count": 1
+    }
+   },
+   {
+    "trigger": {
+     "every": 100
+    },
+    "warningSec": 3,
+    "action": {
+     "kind": "arena.shrink",
+     "tiles": 2
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "sweeper",
+    "speed": 2,
+    "count": 1
+   },
+   {
+    "kind": "falling_block",
+    "speed": 2,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 3,
+    "max": 8
+   },
+   {
+    "kind": "speed",
+    "spawnEverySec": 12,
+    "max": 2
+   },
+   {
+    "kind": "shield",
+    "spawnEverySec": 15,
+    "max": 2
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 120,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 120,
+   "countdownSec": 3
+  }
+ },
+ "R4-contradictory": {
+  "specVersion": "0.1",
+  "seed": 404101,
+  "meta": {
+   "title": "Paradox Arena",
+   "description": "One human against three bots in an impossible arena! Jump across disappearing tiles and survive the hazards to be the last one standing."
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "neon"
+  },
+  "players": {
+   "count": 4,
+   "controllers": [
+    "human",
+    "bot",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 5,
+   "lives": 2,
+   "abilities": [
+    "dash",
+    "jump"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 12
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "floor.collapse",
+     "pattern": "outside_in",
+     "fraction": 0.15
+    }
+   },
+   {
+    "trigger": {
+     "every": 20
+    },
+    "warningSec": 2,
+    "action": {
+     "kind": "hazard.spawn",
+     "hazard": "sweeper",
+     "count": 1
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "sweeper",
+    "speed": 2.5,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "shield",
+    "spawnEverySec": 10,
+    "max": 2
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "last_alive"
+  },
+  "round": {
+   "maxDurationSec": 120,
+   "countdownSec": 3
+  }
+ },
+ "R5a-repeat": {
+  "specVersion": "0.1",
+  "seed": 98765,
+  "meta": {
+   "title": "Candy Coin Race",
+   "description": "Collect the most candy coins in 60 seconds against two bots to win!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "candy"
+  },
+  "players": {
+   "count": 3,
+   "controllers": [
+    "human",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 3,
+   "abilities": [
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [],
+  "hazards": [],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 2,
+    "max": 5
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "R5b-repeat": {
+  "specVersion": "0.1",
+  "seed": 1337,
+  "meta": {
+   "title": "Candy Coin Race",
+   "description": "Collect the most candy coins in one minute against two bots to win!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "candy"
+  },
+  "players": {
+   "count": 3,
+   "controllers": [
+    "human",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 4,
+   "lives": 3,
+   "abilities": [
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [],
+  "hazards": [],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 2,
+    "max": 5
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ },
+ "R5c-repeat": {
+  "specVersion": "0.1",
+  "seed": 80018,
+  "meta": {
+   "title": "Candy Coin Race",
+   "description": "Race against two bots in Candy Land! Grab as many coins as you can in 60 seconds. Use dash to speed ahead!"
+  },
+  "arena": {
+   "width": 14,
+   "height": 14,
+   "initialFloor": "solid",
+   "theme": "candy"
+  },
+  "players": {
+   "count": 3,
+   "controllers": [
+    "human",
+    "bot",
+    "bot"
+   ],
+   "moveSpeed": 5,
+   "lives": 3,
+   "abilities": [
+    "dash"
+   ],
+   "attack": null
+  },
+  "events": [
+   {
+    "trigger": {
+     "every": 15
+    },
+    "warningSec": 1,
+    "action": {
+     "kind": "players.speed",
+     "multiplier": 1.3,
+     "durationSec": 5
+    }
+   }
+  ],
+  "hazards": [
+   {
+    "kind": "roamer",
+    "speed": 1.5,
+    "count": 1
+   }
+  ],
+  "pickups": [
+   {
+    "kind": "coin",
+    "spawnEverySec": 2,
+    "max": 8
+   },
+   {
+    "kind": "speed",
+    "spawnEverySec": 8,
+    "max": 2
+   }
+  ],
+  "enemies": [],
+  "winCondition": {
+   "type": "most_points",
+   "seconds": 60,
+   "source": "pickups"
+  },
+  "round": {
+   "maxDurationSec": 60,
+   "countdownSec": 3
+  }
+ }
+}

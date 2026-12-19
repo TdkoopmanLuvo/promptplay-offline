@@ -1,0 +1,27 @@
+{
+  "specVersion": "0.1",
+  "seed": 20261003,
+  "meta": {
+    "title": "Floor Frenzy",
+    "description": "Four players, one shifting floor. Every 20 seconds the floor reshuffles. Last player standing wins."
+  },
+  "arena": { "width": 14, "height": 14, "initialFloor": "solid", "theme": "neon" },
+  "players": {
+    "count": 4,
+    "controllers": ["human", "bot", "bot", "bot"],
+    "moveSpeed": 4,
+    "lives": 1,
+    "abilities": ["jump"]
+  },
+  "events": [
+    {
+      "trigger": { "every": 20 },
+      "warningSec": 3,
+      "action": { "kind": "floor.reshuffle", "pattern": "random", "safeFraction": 0.4 }
+    }
+  ],
+  "hazards": [],
+  "pickups": [],
+  "winCondition": { "type": "last_alive" },
+  "round": { "maxDurationSec": 180, "countdownSec": 3 }
+}

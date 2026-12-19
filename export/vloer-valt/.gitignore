@@ -1,0 +1,8 @@
+dist/
+*.zip
+single/
+capture/
+dist-*/
+single-*/
+compare/
+diag.ai.ts

@@ -1,0 +1,567 @@
+[
+  {
+    "level": 1,
+    "brief": "Een arena waar de vloer langzaam wegvalt. Pak zoveel mogelijk munten voordat je valt. Rustig begin. Eén speler tegen computerspelers, ronde van 40 seconden.",
+    "seconds": 81.8,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  },
+  {
+    "level": 2,
+    "brief": "Vloer die wegvalt in een ijsarena, munten verspreid, één langzame zaag die rondrijdt. Eén speler tegen computerspelers, ronde van 40 seconden.",
+    "seconds": 122.3,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": false,
+    "outcome": {
+      "ok": false,
+      "kind": "repair_exhausted",
+      "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+      "stats": {
+        "mode": "create",
+        "outcome": "repair_exhausted",
+        "latencyMs": 122330,
+        "aiCalls": 3,
+        "classifierCalls": 4,
+        "repairs": 2,
+        "repairReasons": [
+          "winCondition: last_alive requires at least 2 players",
+          "winCondition: last_alive requires at least 2 players",
+          "winCondition: last_alive requires at least 2 players"
+        ],
+        "usage": [
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 474,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 4713,
+            "outputTokens": 539,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 589,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5082,
+            "outputTokens": 539,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 589,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5082,
+            "outputTokens": 539,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 589,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          }
+        ],
+        "decisions": [
+          "prompt:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW"
+        ]
+      }
+    }
+  },
+  {
+    "level": 3,
+    "brief": "Neon-arena: elke paar seconden stort een deel van de vloer in. Munten op de randen. Blijf staan en verzamel. Eén speler tegen computerspelers, ronde van 45 seconden.",
+    "seconds": 98.8,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": false,
+    "outcome": {
+      "ok": false,
+      "kind": "repair_exhausted",
+      "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+      "stats": {
+        "mode": "create",
+        "outcome": "repair_exhausted",
+        "latencyMs": 98832,
+        "aiCalls": 3,
+        "classifierCalls": 4,
+        "repairs": 2,
+        "repairReasons": [
+          "players.controllers: controllers length must equal players.count",
+          "players.controllers: controllers length must equal players.count",
+          "players.controllers: controllers length must equal players.count"
+        ],
+        "usage": [
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 482,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 4721,
+            "outputTokens": 509,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 651,
+            "outputTokens": 7,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5090,
+            "outputTokens": 516,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 651,
+            "outputTokens": 7,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5092,
+            "outputTokens": 516,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 651,
+            "outputTokens": 7,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          }
+        ],
+        "decisions": [
+          "prompt:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW"
+        ]
+      }
+    }
+  },
+  {
+    "level": 4,
+    "brief": "Lava-arena met vallende vloer en twee rondrijdende zagen. Rode munten geven extra punten. Eén speler tegen computerspelers, ronde van 45 seconden.",
+    "seconds": 119.4,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": false,
+    "outcome": {
+      "ok": false,
+      "kind": "repair_exhausted",
+      "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+      "stats": {
+        "mode": "create",
+        "outcome": "repair_exhausted",
+        "latencyMs": 119425,
+        "aiCalls": 3,
+        "classifierCalls": 4,
+        "repairs": 2,
+        "repairReasons": [
+          "Playtest: A beginner playing the human player is often out within the first 10s (TOO_HARD_FOR_BEGINNERS). Make the game fairer — see the playability guidelines.",
+          "Playtest: A beginner playing the human player is often out within the first 10s (TOO_HARD_FOR_BEGINNERS). Make the game fairer — see the playability guidelines.",
+          "Playtest: A beginner playing the human player is often out within the first 10s (TOO_HARD_FOR_BEGINNERS). Make the game fairer — see the playability guidelines."
+        ],
+        "usage": [
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 474,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 4713,
+            "outputTokens": 575,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 627,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5141,
+            "outputTokens": 576,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 628,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5142,
+            "outputTokens": 576,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 628,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          }
+        ],
+        "decisions": [
+          "prompt:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW"
+        ]
+      }
+    }
+  },
+  {
+    "level": 5,
+    "brief": "Snoep-arena: de vloer schuift door elkaar en valt weg. Munten komen snel. Eén vijand die je volgt. Eén speler tegen computerspelers, ronde van 45 seconden.",
+    "seconds": 45.8,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  },
+  {
+    "level": 6,
+    "brief": "Kleine arena, vloer valt snel weg, veel munten, schild als power-up. Eén speler tegen computerspelers, ronde van 45 seconden.",
+    "seconds": 146.6,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": false,
+    "outcome": {
+      "ok": false,
+      "kind": "repair_exhausted",
+      "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+      "stats": {
+        "mode": "create",
+        "outcome": "repair_exhausted",
+        "latencyMs": 146637,
+        "aiCalls": 3,
+        "classifierCalls": 4,
+        "repairs": 2,
+        "repairReasons": [
+          "players.controllers: controllers length must equal players.count",
+          "players.controllers: controllers length must equal players.count",
+          "players.controllers: controllers length must equal players.count"
+        ],
+        "usage": [
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 466,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 4705,
+            "outputTokens": 658,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 782,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5185,
+            "outputTokens": 651,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 763,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5180,
+            "outputTokens": 651,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 763,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          }
+        ],
+        "decisions": [
+          "prompt:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW"
+        ]
+      }
+    }
+  },
+  {
+    "level": 7,
+    "brief": "Grote arena met zwak ijs dat breekt als je er vaak overheen loopt. Munten en twee vijanden. Eén speler tegen computerspelers, ronde van 50 seconden.",
+    "seconds": 107,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": false,
+    "outcome": {
+      "ok": false,
+      "kind": "repair_exhausted",
+      "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+      "stats": {
+        "mode": "create",
+        "outcome": "repair_exhausted",
+        "latencyMs": 106969,
+        "aiCalls": 3,
+        "classifierCalls": 4,
+        "repairs": 2,
+        "repairReasons": [
+          "players.controllers: controllers length must equal players.count",
+          "players.controllers: controllers length must equal players.count",
+          "players.controllers: controllers length must equal players.count"
+        ],
+        "usage": [
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 473,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 4712,
+            "outputTokens": 486,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 589,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5056,
+            "outputTokens": 479,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 570,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5052,
+            "outputTokens": 479,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 570,
+            "outputTokens": 8,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          }
+        ],
+        "decisions": [
+          "prompt:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW",
+          "spec:ALLOW"
+        ]
+      }
+    }
+  },
+  {
+    "level": 8,
+    "brief": "Vloer stort in golven in, daarna komt een deel terug. Snelheidsboost als power-up. Drie zagen. Eén speler tegen computerspelers, ronde van 50 seconden.",
+    "seconds": 152.4,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": false,
+    "outcome": {
+      "ok": false,
+      "kind": "repair_exhausted",
+      "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+      "stats": {
+        "mode": "create",
+        "outcome": "repair_exhausted",
+        "latencyMs": 152374,
+        "aiCalls": 3,
+        "classifierCalls": 1,
+        "repairs": 2,
+        "repairReasons": [
+          "spec.events.2.action.subject: player.moveSpeed takes no subject",
+          "spec.events.2.action.subject: player.moveSpeed takes no subject",
+          "spec.events.2.action.subject: player.moveSpeed takes no subject"
+        ],
+        "usage": [
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 476,
+            "outputTokens": 7,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 4715,
+            "outputTokens": 702,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5205,
+            "outputTokens": 702,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          },
+          {
+            "model": "ollama:luvo-core:0.1",
+            "inputTokens": 5205,
+            "outputTokens": 702,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "thinkingTokens": 0
+          }
+        ],
+        "decisions": [
+          "prompt:ALLOW"
+        ]
+      }
+    }
+  },
+  {
+    "level": 9,
+    "brief": "Doolhof-achtige arena waar de vloer wegvalt. Vijanden worden sneller. Munten blijven komen. Eén speler tegen computerspelers, ronde van 55 seconden.",
+    "seconds": 64.3,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  },
+  {
+    "level": 10,
+    "brief": "Finale: de vloer valt heel snel weg, drie vijanden en zagen, rode munten. Overleef zo lang mogelijk. Eén speler tegen computerspelers, ronde van 60 seconden.",
+    "seconds": 58.7,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  }
+]

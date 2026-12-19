@@ -1,0 +1,59 @@
+{
+  "specVersion": "0.1",
+  "seed": 123456,
+  "meta": {
+    "title": "Neon Collapse",
+    "description": "Two players compete in a neon arena where parts of the floor collapse every few seconds. Collect coins on the edges to earn points. The player with the most coins after 45 seconds wins."
+  },
+  "arena": {
+    "width": 12,
+    "height": 12,
+    "initialFloor": "checker",
+    "theme": "neon"
+  },
+  "players": {
+    "count": 2,
+    "controllers": [
+      "human",
+      "bot"
+    ],
+    "moveSpeed": 4,
+    "lives": 3,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 10
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.15
+      }
+    }
+  ],
+  "hazards": [],
+  "pickups": [
+    {
+      "kind": "coin",
+      "spawnEverySec": 2,
+      "max": 5
+    }
+  ],
+  "enemies": [],
+  "winCondition": {
+    "type": "most_points",
+    "seconds": 45,
+    "source": "pickups"
+  },
+  "round": {
+    "maxDurationSec": 45,
+    "countdownSec": 3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "specVersion": "0.1",
+  "seed": 12345,
+  "meta": {
+    "title": "Ice Arena Challenge",
+    "description": "Collect as many coins as you can in 50 seconds. The player with the most coins wins!"
+  },
+  "arena": {
+    "width": 16,
+    "height": 16,
+    "initialFloor": "rings",
+    "theme": "ice"
+  },
+  "players": {
+    "count": 2,
+    "controllers": [
+      "human",
+      "bot"
+    ],
+    "moveSpeed": 4,
+    "lives": 3,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [],
+  "hazards": [],
+  "pickups": [
+    {
+      "kind": "coin",
+      "spawnEverySec": 10,
+      "max": 5
+    }
+  ],
+  "enemies": [
+    {
+      "tier": "normal",
+      "behavior": "chase",
+      "target": "nearest_player",
+      "speed": 2,
+      "health": 1,
+      "count": 1
+    }
+  ],
+  "winCondition": {
+    "type": "most_points",
+    "seconds": 50,
+    "source": "pickups"
+  },
+  "round": {
+    "maxDurationSec": 50,
+    "countdownSec": 3
+  }
+}

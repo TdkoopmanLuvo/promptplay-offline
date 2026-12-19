@@ -1,0 +1,68 @@
+{
+  "specVersion": "0.1",
+  "seed": 12345,
+  "meta": {
+    "title": "Floor Frenzy",
+    "description": "One player must survive for 50 seconds while the floor reshuffles in waves and two saws cut through the floor. Watch out for the saws!"
+  },
+  "arena": {
+    "width": 12,
+    "height": 12,
+    "initialFloor": "solid",
+    "theme": "neon"
+  },
+  "players": {
+    "count": 1,
+    "controllers": [
+      "human"
+    ],
+    "moveSpeed": 4,
+    "lives": 3,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 10
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.15
+      }
+    },
+    {
+      "trigger": {
+        "every": 20
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "hazard.spawn",
+        "hazard": "sweeper",
+        "count": 2
+      }
+    }
+  ],
+  "hazards": [
+    {
+      "kind": "sweeper",
+      "speed": 2,
+      "count": 2
+    }
+  ],
+  "pickups": [],
+  "enemies": [],
+  "winCondition": {
+    "type": "survive",
+    "seconds": 50
+  },
+  "round": {
+    "maxDurationSec": 50,
+    "countdownSec": 3
+  }
+}

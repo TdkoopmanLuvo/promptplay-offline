@@ -1,0 +1,79 @@
+{
+  "specVersion": "0.1",
+  "seed": 123456,
+  "meta": {
+    "title": "Coin Collector",
+    "description": "Collect as many coins as you can before the floor falls away. The arena starts calmly, but the floor will gradually disappear over 40 seconds."
+  },
+  "arena": {
+    "width": 16,
+    "height": 12,
+    "initialFloor": "solid",
+    "theme": "candy"
+  },
+  "players": {
+    "count": 1,
+    "controllers": [
+      "human"
+    ],
+    "moveSpeed": 4,
+    "lives": 3,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 10
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.1
+      }
+    },
+    {
+      "trigger": {
+        "every": 20
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.1
+      }
+    },
+    {
+      "trigger": {
+        "every": 30
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.1
+      }
+    }
+  ],
+  "hazards": [],
+  "pickups": [
+    {
+      "kind": "coin",
+      "spawnEverySec": 5,
+      "max": 5
+    }
+  ],
+  "enemies": [],
+  "winCondition": {
+    "type": "survive",
+    "seconds": 40
+  },
+  "round": {
+    "maxDurationSec": 40,
+    "countdownSec": 3
+  }
+}

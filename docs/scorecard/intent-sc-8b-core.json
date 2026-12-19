@@ -1,0 +1,563 @@
+{
+  "model": {
+    "generation": "ollama:ministral-3:8b",
+    "classifier": "ollama:luvo-core:0.1"
+  },
+  "bare": false,
+  "passed": 44,
+  "total": 47,
+  "rows": [
+    {
+      "n": 1,
+      "idea": "Een kat die vallende pizza's vangt in de keuken, 45 seconden",
+      "made": true,
+      "seconds": 92.4,
+      "title": "Pizza-Poetser",
+      "description": "Spring als een kat door de keuken en vang de vallende pizzas (red_coins) in 45 seconden! Wie het meeste punten scoort wint.",
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": true
+        },
+        {
+          "label": "geen gevaar dat de pizza's voorstelt als enige inhoud",
+          "ok": true
+        },
+        {
+          "label": "45 seconden",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 45,
+        "source": "pickups"
+      },
+      "pickups": [
+        "red_coin",
+        "coin"
+      ],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "neon"
+    },
+    {
+      "n": 2,
+      "idea": "Verzamel zoveel mogelijk sterren in 60 seconden",
+      "made": true,
+      "seconds": 99.3,
+      "title": "Sterrenstorm",
+      "description": "Vlieg door een sterrenregen en verzamel zoveel mogelijk glinsterende sterren in 60 seconden! Maak gebruik van je snelheid om te ontkomen aan vallende blokken en hop over de gaten in de vloer. Wie verz",
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": true
+        },
+        {
+          "label": "60 seconden",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 60,
+        "source": "pickups"
+      },
+      "pickups": [
+        "coin"
+      ],
+      "hazards": [
+        "falling_block"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "neon"
+    },
+    {
+      "n": 3,
+      "idea": "Ontwijk vallende stenen en blijf 45 seconden in leven",
+      "made": true,
+      "seconds": 84.5,
+      "title": "Blokken Bliksem",
+      "description": "Blijf 45 seconden veilig. Pas op voor vallende blokken.",
+      "results": [
+        {
+          "label": "doel: overleven",
+          "ok": true
+        },
+        {
+          "label": "vallende blokken",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 45
+      },
+      "pickups": [],
+      "hazards": [
+        "falling_block"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "lava"
+    },
+    {
+      "n": 4,
+      "idea": "Robots achtervolgen me en ik kan ze wegschieten",
+      "made": true,
+      "seconds": 127.7,
+      "title": "Robot Blaster",
+      "description": "Robots achtervolgen je door de arena. Schiet ze weg voordat ze je raken! Probeer zo lang mogelijk te overleven terwijl de robots sneller worden en er meer bijkomen.",
+      "results": [
+        {
+          "label": "schieten aan",
+          "ok": true
+        },
+        {
+          "label": "achtervolgende vijanden",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 60
+      },
+      "pickups": [
+        "shield"
+      ],
+      "hazards": [],
+      "enemies": 2,
+      "attack": true,
+      "theme": "neon"
+    },
+    {
+      "n": 5,
+      "idea": "Met z'n tweeën op één toetsenbord, wie het langst blijft staan wint",
+      "made": true,
+      "seconds": 75.6,
+      "title": "Tweeën Overleven",
+      "description": "Met z'n tweeën op één toetsenbord probeer je zo lang mogelijk te overleven. De laatste speler die nog staat wint!",
+      "results": [
+        {
+          "label": "2 mensen",
+          "ok": true
+        },
+        {
+          "label": "laatste over",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "last_alive"
+      },
+      "pickups": [],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "neon"
+    },
+    {
+      "n": 6,
+      "idea": "Ontsnap uit een doolhof voordat de tijd op is",
+      "made": true,
+      "seconds": 99.8,
+      "title": "Labyrint Escape",
+      "description": "Navigeer door een veranderend labyrint en probeer als eerste uit te komen voordat de tijd op is. Gebruik je sprong om over gaten te springen en ontwijk zwevende obstakels.",
+      "results": [
+        {
+          "label": "doel: ontsnappen",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "reach_exit",
+        "seconds": 30
+      },
+      "pickups": [],
+      "hazards": [
+        "falling_block"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "neon"
+    },
+    {
+      "n": 7,
+      "idea": "De vloer verdwijnt steeds meer en wie valt is af",
+      "made": true,
+      "seconds": 82,
+      "title": "Vloer Verdwijnt",
+      "description": "Spring over de verdwijnende vloer en blijf zo lang mogelijk in leven. Wie valt, is af. Het spel wordt moeilijker naarmate de vloer meer verdwijnt.",
+      "results": [
+        {
+          "label": "vloer stort in",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 90
+      },
+      "pickups": [],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "lava"
+    },
+    {
+      "n": 8,
+      "idea": "Een ijsbaan waar je sneeuwballen moet ontwijken",
+      "made": true,
+      "seconds": 77.1,
+      "title": "IJsbaan Drifters",
+      "description": "Blijf 60 seconden veilig. Ontwijk de stuiterende obstakels.",
+      "results": [
+        {
+          "label": "ijsthema",
+          "ok": true
+        },
+        {
+          "label": "iets om te ontwijken",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 60
+      },
+      "pickups": [
+        "shield"
+      ],
+      "hazards": [
+        "roamer"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "ice"
+    },
+    {
+      "n": 9,
+      "idea": "Pak snoepjes, de rode snoepjes zijn extra veel waard",
+      "made": true,
+      "seconds": 96.7,
+      "title": "Snoepjes Snelverzamelaar",
+      "description": "Pak zoveel mogelijk munten in 60 seconden. Pas op voor vallende blokken. Rode munten zijn 5 punten waard.",
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": true
+        },
+        {
+          "label": "rode munt",
+          "ok": true
+        },
+        {
+          "label": "snoepthema",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 60,
+        "source": "pickups"
+      },
+      "pickups": [
+        "coin",
+        "red_coin"
+      ],
+      "hazards": [
+        "falling_block"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "candy"
+    },
+    {
+      "n": 10,
+      "idea": "Monsters die elke 15 seconden sneller worden",
+      "made": true,
+      "seconds": 82,
+      "title": "Snelheidsspel: Monsterjacht",
+      "description": "Blijf 15 seconden veilig. Zap de wezens weg.",
+      "results": [
+        {
+          "label": "vijanden",
+          "ok": true
+        },
+        {
+          "label": "sneller elke 15 s",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 15
+      },
+      "pickups": [
+        "shield"
+      ],
+      "hazards": [],
+      "enemies": 1,
+      "attack": true,
+      "theme": "neon"
+    },
+    {
+      "n": 11,
+      "idea": "Een lava-arena met een draaiende laserbalk",
+      "made": true,
+      "seconds": 66.3,
+      "title": "Lava Laser Overleven",
+      "description": "Ontwijk de draaiende laserbalk in deze lava-arena en probeer zo lang mogelijk te overleven. Gebruik je sprong om de laser te ontwijken en vermijd de hete lava.",
+      "results": [
+        {
+          "label": "lavathema",
+          "ok": true
+        },
+        {
+          "label": "draaiende balk",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 60
+      },
+      "pickups": [
+        "shield"
+      ],
+      "hazards": [
+        "sweeper"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "lava"
+    },
+    {
+      "n": 12,
+      "idea": "Een makkelijk spelletje voor mijn broertje van 6",
+      "made": true,
+      "seconds": 55.8,
+      "title": "Lieve Lopen",
+      "description": "Loop door de kleurrijke arena en probeer zo lang mogelijk in leven te blijven! Dit spel is speciaal gemaakt voor jonge spelers.",
+      "results": [
+        {
+          "label": "3 levens",
+          "ok": true
+        },
+        {
+          "label": "geen achtervolgers",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 60
+      },
+      "pickups": [
+        "coin"
+      ],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "neon"
+    },
+    {
+      "n": 13,
+      "idea": "Pak de snelheidsboosts en ontwijk de stuiterende ballen",
+      "made": true,
+      "seconds": 76.6,
+      "title": "Speed Dash &",
+      "description": "Pak zoveel mogelijk munten in 60 seconden. Ontwijk de stuiterende obstakels.",
+      "results": [
+        {
+          "label": "snelheidsboost",
+          "ok": true
+        },
+        {
+          "label": "stuiterende ballen",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 60,
+        "source": "pickups"
+      },
+      "pickups": [
+        "speed",
+        "coin"
+      ],
+      "hazards": [
+        "roamer"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "neon"
+    },
+    {
+      "n": 14,
+      "idea": "Schiet slijmpjes weg, wie de meeste verslaat wint",
+      "made": false,
+      "seconds": 3.9,
+      "results": [
+        {
+          "label": "schieten aan",
+          "ok": false
+        },
+        {
+          "label": "punten door verslaan",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "attack": false,
+      "outcome": {
+        "ok": false,
+        "kind": "blocked",
+        "message": "Die game kan ik niet maken. Laten we iets leuks en vriendelijks maken. Probeer bijvoorbeeld een muntenrace, ontsnappen van een lavavloer of vallende blokken ontwijken.",
+        "stats": {
+          "mode": "create",
+          "outcome": "blocked",
+          "latencyMs": 3910,
+          "aiCalls": 0,
+          "classifierCalls": 1,
+          "repairs": 0,
+          "repairReasons": [],
+          "usage": [
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 443,
+              "outputTokens": 39,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            }
+          ],
+          "decisions": [
+            "prompt:BLOCK"
+          ]
+        }
+      }
+    },
+    {
+      "n": 15,
+      "idea": "Een bos waar de vloer elke 20 seconden verandert",
+      "made": true,
+      "seconds": 65.7,
+      "title": "Bos Avontuur: Veranderende Vloer",
+      "description": "Loop door een bos waar de vloer elke 20 seconden verandert. Spring over gaten en probeer zo lang mogelijk te overleven in deze wisselende omgeving. Wie het langst doorhoudt, wint!",
+      "results": [
+        {
+          "label": "bosthema",
+          "ok": true
+        },
+        {
+          "label": "vloer husselt elke 20 s",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 20
+      },
+      "pickups": [
+        "coin"
+      ],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "forest"
+    },
+    {
+      "n": 16,
+      "idea": "Vang de appels die uit de boom vallen",
+      "made": true,
+      "seconds": 64.1,
+      "title": "Appelvangst",
+      "description": "Loop door een boomgaard en vang de appels die uit de boom vallen voordat ze op de grond vallen. Wie het meeste punten scoort wint!",
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 60,
+        "source": "pickups"
+      },
+      "pickups": [
+        "coin"
+      ],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "forest"
+    }
+  ]
+}

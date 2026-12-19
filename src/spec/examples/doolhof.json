@@ -1,0 +1,13 @@
+{
+  "specVersion": "0.1",
+  "seed": 31337,
+  "meta": { "title": "Ontsnap uit het doolhof", "description": "Je staat in een doolhof boven de lava. Vind de groene deur binnen 60 seconden. Pas op voor het rollende rotsblok." },
+  "arena": { "width": 22, "height": 22, "initialFloor": "solid", "theme": "lava" },
+  "players": { "count": 1, "controllers": ["human"], "moveSpeed": 3.5, "lives": 3, "abilities": ["dash"] },
+  "events": [],
+  "hazards": [ { "kind": "roamer", "speed": 2, "count": 1 } ],
+  "pickups": [ { "kind": "speed", "spawnEverySec": 10, "max": 1 } ],
+  "enemies": [],
+  "winCondition": { "type": "reach_exit", "seconds": 60 },
+  "round": { "maxDurationSec": 60, "countdownSec": 3 }
+}

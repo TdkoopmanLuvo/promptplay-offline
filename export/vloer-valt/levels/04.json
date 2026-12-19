@@ -1,0 +1,74 @@
+{
+  "specVersion": "0.1",
+  "seed": 12345,
+  "meta": {
+    "title": "Lava Survival",
+    "description": "Collect coins to earn points while avoiding a falling floor and a slow saw. Survive for 45 seconds."
+  },
+  "arena": {
+    "width": 12,
+    "height": 12,
+    "initialFloor": "checker",
+    "theme": "lava"
+  },
+  "players": {
+    "count": 1,
+    "controllers": [
+      "human"
+    ],
+    "moveSpeed": 4,
+    "lives": 3,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 15
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.15
+      }
+    },
+    {
+      "trigger": {
+        "every": 30
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "hazard.spawn",
+        "hazard": "sweeper",
+        "count": 1
+      }
+    }
+  ],
+  "hazards": [
+    {
+      "kind": "sweeper",
+      "speed": 1,
+      "count": 1
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "coin",
+      "spawnEverySec": 5,
+      "max": 5
+    }
+  ],
+  "enemies": [],
+  "winCondition": {
+    "type": "survive",
+    "seconds": 45
+  },
+  "round": {
+    "maxDurationSec": 45,
+    "countdownSec": 3
+  }
+}

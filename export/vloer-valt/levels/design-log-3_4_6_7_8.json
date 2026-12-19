@@ -1,0 +1,52 @@
+[
+  {
+    "level": 3,
+    "brief": "Neon-arena waar elke paar seconden een deel van de vloer instort. Munten op de randen. Twee spelers: jij en één computerspeler. Wie de meeste munten heeft na 45 seconden wint.",
+    "seconds": 35.6,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  },
+  {
+    "level": 4,
+    "brief": "Lava-arena met vallende vloer en één langzame zaag. Munten verzamelen. Eén speler, overleef 45 seconden.",
+    "seconds": 38.6,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  },
+  {
+    "level": 6,
+    "brief": "Kleine arena, de vloer valt weg, veel munten en een schild als power-up. Twee spelers: jij en één computerspeler. Meeste munten na 45 seconden wint.",
+    "seconds": 65.2,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  },
+  {
+    "level": 7,
+    "brief": "Grote ijs-arena met zwak ijs dat breekt. Munten en één vijand. Twee spelers: jij en één computerspeler. Meeste munten na 50 seconden wint.",
+    "seconds": 60.2,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  },
+  {
+    "level": 8,
+    "brief": "De vloer stort in golven in en een deel komt terug. Snelheidsboost als power-up en twee zagen. Eén speler, overleef 50 seconden.",
+    "seconds": 380.7,
+    "model": {
+      "generation": "ollama:luvo-core:0.1",
+      "classifier": "ollama:luvo-core:0.1"
+    },
+    "ok": true
+  }
+]

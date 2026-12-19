@@ -1,0 +1,13 @@
+{
+  "specVersion": "0.1",
+  "seed": 55017,
+  "meta": { "title": "Snoepjacht", "description": "Snoepjes zweven door het snoepbos. Pak er in 60 seconden zoveel mogelijk; rode zijn extra veel waard. Ontwijk het rollende gombeertje." },
+  "arena": { "width": 16, "height": 12, "initialFloor": "solid", "theme": "candy" },
+  "players": { "count": 3, "controllers": ["human", "bot", "bot"], "moveSpeed": 5, "lives": 3, "abilities": ["dash"] },
+  "events": [],
+  "hazards": [ { "kind": "roamer", "speed": 2, "count": 1 } ],
+  "pickups": [ { "kind": "coin", "spawnEverySec": 2, "max": 5, "moving": true }, { "kind": "red_coin", "spawnEverySec": 8, "max": 1 } ],
+  "enemies": [],
+  "winCondition": { "type": "most_points", "seconds": 60, "source": "pickups" },
+  "round": { "maxDurationSec": 60, "countdownSec": 3 }
+}

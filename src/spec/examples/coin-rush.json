@@ -1,0 +1,32 @@
+{
+  "specVersion": "0.1",
+  "seed": 77,
+  "meta": {
+    "title": "Coin Rush",
+    "description": "Grab more coins than everyone else in 60 seconds while the edges crumble and roamers drift around."
+  },
+  "arena": { "width": 16, "height": 12, "initialFloor": "solid", "theme": "candy" },
+  "players": {
+    "count": 3,
+    "controllers": ["human", "bot", "bot"],
+    "moveSpeed": 5,
+    "lives": 3,
+    "abilities": ["dash"]
+  },
+  "events": [
+    {
+      "trigger": { "every": 15 },
+      "warningSec": 2,
+      "action": { "kind": "floor.collapse", "pattern": "outside_in", "fraction": 0.15 }
+    },
+    {
+      "trigger": { "at": 30 },
+      "warningSec": 2,
+      "action": { "kind": "hazard.spawn", "hazard": "roamer", "count": 1 }
+    }
+  ],
+  "hazards": [{ "kind": "roamer", "speed": 2, "count": 1 }],
+  "pickups": [{ "kind": "coin", "spawnEverySec": 2, "max": 5 }],
+  "winCondition": { "type": "most_points", "seconds": 60, "source": "pickups" },
+  "round": { "maxDurationSec": 60, "countdownSec": 3 }
+}

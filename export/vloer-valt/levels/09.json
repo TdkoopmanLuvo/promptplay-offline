@@ -1,0 +1,131 @@
+{
+  "specVersion": "0.1",
+  "seed": 12345,
+  "meta": {
+    "title": "Floor Collapse Frenzy",
+    "description": "Survive for 55 seconds as one of four players. The floor keeps collapsing, enemies get faster, and coins keep appearing."
+  },
+  "arena": {
+    "width": 16,
+    "height": 12,
+    "initialFloor": "solid",
+    "theme": "neon"
+  },
+  "players": {
+    "count": 4,
+    "controllers": [
+      "human",
+      "bot",
+      "bot",
+      "bot"
+    ],
+    "moveSpeed": 4,
+    "lives": 3,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 15
+      },
+      "warningSec": 3,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.2
+      }
+    },
+    {
+      "trigger": {
+        "every": 10
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "modify",
+        "target": "enemy.speed",
+        "subject": "all",
+        "op": "multiply",
+        "value": 1.1
+      }
+    },
+    {
+      "trigger": {
+        "every": 15
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "hazard.spawn",
+        "hazard": "sweeper",
+        "count": 1
+      }
+    },
+    {
+      "trigger": {
+        "every": 20
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "enemy.spawn",
+        "tier": "strong",
+        "count": 1
+      }
+    },
+    {
+      "trigger": {
+        "every": 30
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "modify",
+        "target": "pickup.spawnEverySec",
+        "subject": "coin",
+        "op": "multiply",
+        "value": 0.8
+      }
+    }
+  ],
+  "hazards": [
+    {
+      "kind": "sweeper",
+      "speed": 2,
+      "count": 1
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "coin",
+      "spawnEverySec": 5,
+      "max": 5
+    }
+  ],
+  "enemies": [
+    {
+      "tier": "normal",
+      "behavior": "chase",
+      "target": "human",
+      "speed": 1.8,
+      "health": 1,
+      "count": 2
+    },
+    {
+      "tier": "strong",
+      "behavior": "chase",
+      "target": "human",
+      "speed": 1.4,
+      "health": 3,
+      "count": 1
+    }
+  ],
+  "winCondition": {
+    "type": "survive",
+    "seconds": 55
+  },
+  "round": {
+    "maxDurationSec": 55,
+    "countdownSec": 3
+  }
+}

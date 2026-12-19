@@ -1,0 +1,30 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+coverage/
+.claude/
+evals/results/
+.data/
+
+# Marketing media (large binaries, kept outside the code repository)
+marketing/
+
+# Defensive: local databases, keys, logs and platform links never belong in git
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.p12
+*.log
+.vercel/
+
+.venv-model/

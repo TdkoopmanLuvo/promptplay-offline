@@ -1,0 +1,1507 @@
+{
+ "floor-frenzy": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 20261003,
+    "durationSec": 180,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20268922,
+    "durationSec": 80.43333333333334,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20276841,
+    "durationSec": 60.43333333333333,
+    "reason": "last_alive",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20284760,
+    "durationSec": 120.43333333333334,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20292679,
+    "durationSec": 140.43333333333334,
+    "reason": "last_alive",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20300598,
+    "durationSec": 180,
+    "reason": "time_up",
+    "winners": [
+     1,
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 130.43333333333334,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "coin-rush": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 77,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 7996,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 15915,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 23834,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 31753,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 39672,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "sweeper-survival": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 4242,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 12161,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20080,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 27999,
+    "durationSec": 43.21666666666667,
+    "reason": "all_eliminated",
+    "winners": [],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 35918,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 43837,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 45,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "slime-blaster": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 5150,
+    "durationSec": 90,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 13069,
+    "durationSec": 90,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20988,
+    "durationSec": 90,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 28907,
+    "durationSec": 90,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 36826,
+    "durationSec": 90,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 44745,
+    "durationSec": 90,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 90,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "C1-race": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 849201,
+    "durationSec": 47.18333333333333,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 857120,
+    "durationSec": 36.25,
+    "reason": "most_points",
+    "winners": [
+     1,
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 865039,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 872958,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 880877,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 888796,
+    "durationSec": 57.983333333333334,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 58.99166666666667,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "C2-platform": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 882026,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 889945,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 897864,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 905783,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 913702,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 921621,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "C3-adventure": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 1337420,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 1345339,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 1353258,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 1361177,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 1369096,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0,
+     1,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 1377015,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "C4-enemies": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 918273,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 926192,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 934111,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 942030,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 949949,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 957868,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "C5-difficulty": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 12345,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20264,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 28183,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 36102,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 44021,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 51940,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "M1-harder": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 77,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 7996,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 15915,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 23834,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 31753,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 39672,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "M2-add-enemies": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 20261003,
+    "durationSec": 22.2,
+    "reason": "last_alive",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20268922,
+    "durationSec": 20.933333333333334,
+    "reason": "last_alive",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20276841,
+    "durationSec": 20.516666666666666,
+    "reason": "last_alive",
+    "winners": [
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20284760,
+    "durationSec": 21.383333333333333,
+    "reason": "all_eliminated",
+    "winners": [
+     1,
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": true
+   },
+   {
+    "seed": 20292679,
+    "durationSec": 20.883333333333333,
+    "reason": "last_alive",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20300598,
+    "durationSec": 22.766666666666666,
+    "reason": "last_alive",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 21.15833333333333,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0.16666666666666666,
+  "issues": []
+ },
+ "M3-speed": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 4242,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 12161,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 1,
+    "massElimination": false
+   },
+   {
+    "seed": 20080,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 27999,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 35918,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 43837,
+    "durationSec": 45,
+    "reason": "survived",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 45,
+  "earlyEliminationRate": 0.08333333333333333,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "M4-goal": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 20261003,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20268922,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20276841,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20284760,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20292679,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 20300598,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "M6-chain-harder": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 918273,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 926192,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 934111,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 942030,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 949949,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 957868,
+    "durationSec": 60,
+    "reason": "survived",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "R2a-unclear": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 1337,
+    "durationSec": 72.45,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 9256,
+    "durationSec": 60.43333333333333,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 17175,
+    "durationSec": 120,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 25094,
+    "durationSec": 120,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 33013,
+    "durationSec": 56.4,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 40932,
+    "durationSec": 75.43333333333334,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 73.94166666666666,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "R2b-vague": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 101,
+    "durationSec": 120,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 8020,
+    "durationSec": 120,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 15939,
+    "durationSec": 120,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 23858,
+    "durationSec": 120,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 31777,
+    "durationSec": 120,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 39696,
+    "durationSec": 120,
+    "reason": "time_up",
+    "winners": [
+     0,
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 120,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "R3a-long-valid": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 1337,
+    "durationSec": 92.23333333333333,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 9256,
+    "durationSec": 56.53333333333333,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 17175,
+    "durationSec": 109.11666666666666,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 25094,
+    "durationSec": 120,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 33013,
+    "durationSec": 105.83333333333333,
+    "reason": "most_points",
+    "winners": [
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 40932,
+    "durationSec": 90.31666666666666,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 99.03333333333333,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "R4-contradictory": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 404101,
+    "durationSec": 27.016666666666666,
+    "reason": "last_alive",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 412020,
+    "durationSec": 25.4,
+    "reason": "last_alive",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 419939,
+    "durationSec": 36.2,
+    "reason": "last_alive",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 427858,
+    "durationSec": 23.55,
+    "reason": "last_alive",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 1,
+    "massElimination": false
+   },
+   {
+    "seed": 435777,
+    "durationSec": 25.75,
+    "reason": "last_alive",
+    "winners": [
+     3
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 443696,
+    "durationSec": 26.766666666666666,
+    "reason": "last_alive",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 26.258333333333333,
+  "earlyEliminationRate": 0.041666666666666664,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "R5a-repeat": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 98765,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 106684,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 114603,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0,
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 122522,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 130441,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 138360,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "R5b-repeat": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 1337,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 9256,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 17175,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 25094,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 33013,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 40932,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ },
+ "R5c-repeat": {
+  "ok": true,
+  "rounds": [
+   {
+    "seed": 80018,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 87937,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 95856,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 103775,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     0
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 111694,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     2
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   },
+   {
+    "seed": 119613,
+    "durationSec": 60,
+    "reason": "most_points",
+    "winners": [
+     1
+    ],
+    "earlyEliminations": 0,
+    "massElimination": false
+   }
+  ],
+  "medianDurationSec": 60,
+  "earlyEliminationRate": 0,
+  "massEliminationRate": 0,
+  "issues": []
+ }
+}

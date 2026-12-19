@@ -1,0 +1,322 @@
+[
+  {
+    "level": 1,
+    "description": "Vrolijke synthwave voor een rustig eerste game-level, opbouwend",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "synthwave",
+      "form": "calm_story",
+      "energy": "calm",
+      "mood": "bright",
+      "tempo": "slow"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "words",
+      "energy": "words",
+      "mood": "words",
+      "form": "ai",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "synthwave",
+      "bpm": 98,
+      "seed": 1891074192,
+      "energy": 0,
+      "color": "bright",
+      "root": 0
+    }
+  },
+  {
+    "level": 2,
+    "description": "Koele chiptune voor een ijs-level, licht spannend",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "chiptune",
+      "form": "build_drop",
+      "energy": "normal",
+      "mood": "dark",
+      "tempo": "medium"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "ai",
+      "energy": "ai",
+      "mood": "words",
+      "form": "words",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "chiptune",
+      "bpm": 140,
+      "seed": 1798385921,
+      "energy": 1,
+      "color": "dark",
+      "root": 5
+    }
+  },
+  {
+    "level": 3,
+    "description": "Neon dance-beat, energiek, voor een arcade-level",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "chiptune",
+      "form": "short_loop",
+      "energy": "wild",
+      "mood": "bright",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "words",
+      "energy": "words",
+      "mood": "ai",
+      "form": "ai",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "chiptune",
+      "bpm": 154,
+      "seed": 320744582,
+      "energy": 2,
+      "color": "bright",
+      "root": 2
+    }
+  },
+  {
+    "level": 4,
+    "description": "Stoere rock voor een lava-level met zagen",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "rock",
+      "form": "short_loop",
+      "energy": "wild",
+      "mood": "bright",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "words",
+      "energy": "words",
+      "mood": "ai",
+      "form": "ai",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "rock",
+      "bpm": 142,
+      "seed": 1217172627,
+      "energy": 2,
+      "color": "bright",
+      "root": 3
+    }
+  },
+  {
+    "level": 5,
+    "description": "Snelle vrolijke funk voor een snoep-level",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "funk",
+      "form": "short_loop",
+      "energy": "wild",
+      "mood": "bright",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "words",
+      "energy": "words",
+      "mood": "words",
+      "form": "ai",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "funk",
+      "bpm": 112,
+      "seed": 951504167,
+      "energy": 2,
+      "color": "bright",
+      "root": 11
+    }
+  },
+  {
+    "level": 6,
+    "description": "Spannende techno, snel, voor een klein arena-level",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "techno",
+      "form": "build_drop",
+      "energy": "wild",
+      "mood": "dark",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "words",
+      "energy": "words",
+      "mood": "words",
+      "form": "words",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "techno",
+      "bpm": 136,
+      "seed": 176300938,
+      "energy": 2,
+      "color": "dark",
+      "root": 10
+    }
+  },
+  {
+    "level": 7,
+    "description": "Donkere synthwave voor een ijs-level met vijanden",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "synthwave",
+      "form": "build_drop",
+      "energy": "wild",
+      "mood": "dark",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "ai",
+      "energy": "ai",
+      "mood": "words",
+      "form": "ai",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "synthwave",
+      "bpm": 114,
+      "seed": 606950098,
+      "energy": 2,
+      "color": "dark",
+      "root": 10
+    }
+  },
+  {
+    "level": 8,
+    "description": "Drum and bass, wild en snel, voor golven die instorten",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "dnb",
+      "form": "short_loop",
+      "energy": "wild",
+      "mood": "bright",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "words",
+      "energy": "words",
+      "mood": "ai",
+      "form": "ai",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "dnb",
+      "bpm": 174,
+      "seed": 1131739966,
+      "energy": 2,
+      "color": "bright",
+      "root": 10
+    }
+  },
+  {
+    "level": 9,
+    "description": "Mysterieuze techno voor een doolhof-level",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "techno",
+      "form": "build_drop",
+      "energy": "wild",
+      "mood": "dark",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "ai",
+      "energy": "ai",
+      "mood": "words",
+      "form": "ai",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "techno",
+      "bpm": 136,
+      "seed": 190173802,
+      "energy": 2,
+      "color": "dark",
+      "root": 10
+    }
+  },
+  {
+    "level": 10,
+    "description": "Episch en heel wild voor de finale van een arcade-game",
+    "model": "luvo-core:0.1",
+    "plan": {
+      "style": "chiptune",
+      "form": "build_drop",
+      "energy": "wild",
+      "mood": "bright",
+      "tempo": "fast"
+    },
+    "origins": {
+      "style": "words",
+      "tempo": "words",
+      "energy": "words",
+      "mood": "ai",
+      "form": "words",
+      "length": "rule",
+      "instruments": "rule",
+      "parts": "rule",
+      "sound": "rule"
+    },
+    "music": {
+      "v": 1,
+      "style": "chiptune",
+      "bpm": 154,
+      "seed": 1771869954,
+      "energy": 2,
+      "color": "bright",
+      "root": 6
+    }
+  }
+]

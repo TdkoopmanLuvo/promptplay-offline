@@ -1,0 +1,24 @@
+/** Explicit standalone, synthetic-input probe. Never loaded by the website or normal test suite. */
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {deepStrictEqual} from 'node:assert';
+import {LuvoGameInterpreter} from '@/ai/luvo/promptplay';
+import {OllamaClassifier} from '@/ai/ollama';
+import {createGame,modifyGame,type PipelineDeps} from '@/pipeline/run';
+import {PermissiveLocalAbuseControls} from '@/boundaries/abuse';
+import {createSafetyPolicy,InMemoryAuditSink,resolveProfile} from '@/safety';
+if(process.env.LUVO_SERVER_PROBE!=='true')throw Error('Explicit LUVO_SERVER_PROBE=true required');
+const out=process.env.LUVO_PROBE_OUTPUT_DIR||'/tmp';mkdirSync(out,{recursive:true});
+const cfg={url:'http://127.0.0.1:11435',generationModel:'qwen2.5:1.5b',classifierModel:'qwen2.5:1.5b',generationTimeoutMs:180000,classifierTimeoutMs:60000,numCtx:8192};
+const d:PipelineDeps={interpreter:new LuvoGameInterpreter(cfg,fetch,'compact'),classifier:new OllamaClassifier(cfg),policy:createSafetyPolicy(),profile:resolveProfile(),abuse:new PermissiveLocalAbuseControls(),audit:new InMemoryAuditSink(),actorRef:'synthetic-server-probe',onProgress:(stage,attempt)=>console.log(JSON.stringify({stage,attempt})),playtestRounds:4};
+const created=await createGame(d,'A simple game where one player collects ten coins, with no enemies.');
+console.log(JSON.stringify({case:'create',ok:created.ok,kind:!created.ok?created.kind:null,stats:created.stats}));
+if(!created.ok)process.exit(1);
+writeFileSync(join(out,'luvo-compact-created.json'),JSON.stringify(created));
+const modified=await modifyGame(d,created.spec,'Make the player move faster.');
+console.log(JSON.stringify({case:'modify',ok:modified.ok,kind:!modified.ok?modified.kind:null,stats:modified.stats}));
+if(!modified.ok)process.exit(1);
+writeFileSync(join(out,'luvo-compact-modified.json'),JSON.stringify(modified));
+if(modified.spec.players.moveSpeed<=created.spec.players.moveSpeed)throw Error('Speed did not increase');
+const restored=structuredClone(modified.spec);restored.players.moveSpeed=created.spec.players.moveSpeed;deepStrictEqual(restored,created.spec,'Unrequested fields changed');
+console.log(JSON.stringify({serverOnly:'PASS',before:created.spec.players.moveSpeed,after:modified.spec.players.moveSpeed}));

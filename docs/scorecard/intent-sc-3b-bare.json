@@ -1,0 +1,723 @@
+{
+  "model": {
+    "generation": "ollama:ministral-3:3b",
+    "classifier": "ollama:luvo-core:0.1"
+  },
+  "bare": true,
+  "passed": 20,
+  "total": 47,
+  "rows": [
+    {
+      "n": 1,
+      "idea": "Een kat die vallende pizza's vangt in de keuken, 45 seconden",
+      "made": false,
+      "seconds": 62.8,
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": false
+        },
+        {
+          "label": "geen gevaar dat de pizza's voorstelt als enige inhoud",
+          "ok": false
+        },
+        {
+          "label": "45 seconden",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "attack": false,
+      "outcome": {
+        "ok": false,
+        "kind": "repair_exhausted",
+        "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+        "stats": {
+          "mode": "create",
+          "outcome": "repair_exhausted",
+          "latencyMs": 62845,
+          "aiCalls": 1,
+          "classifierCalls": 2,
+          "repairs": 0,
+          "repairReasons": [
+            "Text at envelope.unsupported.0.substitution contains links, contact details or social media references (url). Remove them."
+          ],
+          "usage": [
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 450,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:ministral-3:3b",
+              "inputTokens": 4997,
+              "outputTokens": 681,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 913,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            }
+          ],
+          "decisions": [
+            "prompt:ALLOW",
+            "spec:BLOCK"
+          ]
+        }
+      }
+    },
+    {
+      "n": 2,
+      "idea": "Verzamel zoveel mogelijk sterren in 60 seconden",
+      "made": true,
+      "seconds": 22.2,
+      "title": "Stella Collect",
+      "description": "Collect as many stars as possible in 60 seconds. The floor may collapse, and roamers drift around. Survive to score the most!",
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": true
+        },
+        {
+          "label": "60 seconden",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 60,
+        "source": "pickups"
+      },
+      "pickups": [
+        "coin"
+      ],
+      "hazards": [
+        "roamer"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "candy"
+    },
+    {
+      "n": 3,
+      "idea": "Ontwijk vallende stenen en blijf 45 seconden in leven",
+      "made": true,
+      "seconds": 21.4,
+      "title": "Stenen Overleving",
+      "description": "Dodge de vallende stenen om 45 seconden lang te overleven. Ga vooruit door de arena en wees voorbereid op de vallende obstakels!",
+      "results": [
+        {
+          "label": "doel: overleven",
+          "ok": true
+        },
+        {
+          "label": "vallende blokken",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 45
+      },
+      "pickups": [],
+      "hazards": [
+        "falling_block"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "lava"
+    },
+    {
+      "n": 4,
+      "idea": "Robots achtervolgen me en ik kan ze wegschieten",
+      "made": true,
+      "seconds": 25.8,
+      "title": "Robot Chase & Blast",
+      "description": "Drie robots achtervolgen je in een levendig arena. Schiet ze weg voordat ze je raken! Gebruik je aanval om ze te vernietigen voordat ze jouw leven kosten.",
+      "results": [
+        {
+          "label": "schieten aan",
+          "ok": true
+        },
+        {
+          "label": "achtervolgende vijanden",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 60
+      },
+      "pickups": [],
+      "hazards": [],
+      "enemies": 1,
+      "attack": true,
+      "theme": "forest"
+    },
+    {
+      "n": 5,
+      "idea": "Met z'n tweeën op één toetsenbord, wie het langst blijft staan wint",
+      "made": true,
+      "seconds": 17.4,
+      "title": "Eindstand",
+      "description": "Drie spelers moeten zo lang mogelijk op de wisselende grond blijven staan. Wie het langst overleeft, wint!",
+      "results": [
+        {
+          "label": "2 mensen",
+          "ok": false
+        },
+        {
+          "label": "laatste over",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "last_alive"
+      },
+      "pickups": [],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "forest"
+    },
+    {
+      "n": 6,
+      "idea": "Ontsnap uit een doolhof voordat de tijd op is",
+      "made": false,
+      "seconds": 19.5,
+      "results": [
+        {
+          "label": "doel: ontsnappen",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "attack": false,
+      "outcome": {
+        "ok": false,
+        "kind": "repair_exhausted",
+        "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+        "stats": {
+          "mode": "create",
+          "outcome": "repair_exhausted",
+          "latencyMs": 19473,
+          "aiCalls": 1,
+          "classifierCalls": 2,
+          "repairs": 0,
+          "repairReasons": [
+            "events[0].action: reach_exit builds its own maze floor: no floor or arena events"
+          ],
+          "usage": [
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 441,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:ministral-3:3b",
+              "inputTokens": 4992,
+              "outputTokens": 501,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 693,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            }
+          ],
+          "decisions": [
+            "prompt:ALLOW",
+            "spec:ALLOW"
+          ]
+        }
+      }
+    },
+    {
+      "n": 7,
+      "idea": "De vloer verdwijnt steeds meer en wie valt is af",
+      "made": true,
+      "seconds": 25.5,
+      "title": "Vloer Verdwijnt",
+      "description": "De vloer verdwijnt steeds meer. Beweeg snel om te overleven en verzamel coins om te scoren. De vloer gaat stap voor stap weg, en wie valt, is af. Houd je uit de gaten en maak gebruik van de coins om v",
+      "results": [
+        {
+          "label": "vloer stort in",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 60,
+        "source": "pickups"
+      },
+      "pickups": [
+        "coin"
+      ],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "lava"
+    },
+    {
+      "n": 8,
+      "idea": "Een ijsbaan waar je sneeuwballen moet ontwijken",
+      "made": true,
+      "seconds": 31.8,
+      "title": "Sneeuwbaljacht",
+      "description": "Speel op een ijsbaan waar sneeuwballen (robots) ronddwalen. Schiet ze weg om te overleven!",
+      "results": [
+        {
+          "label": "ijsthema",
+          "ok": true
+        },
+        {
+          "label": "iets om te ontwijken",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 60
+      },
+      "pickups": [],
+      "hazards": [],
+      "enemies": 1,
+      "attack": true,
+      "theme": "ice"
+    },
+    {
+      "n": 9,
+      "idea": "Pak snoepjes, de rode snoepjes zijn extra veel waard",
+      "made": false,
+      "seconds": 23,
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": false
+        },
+        {
+          "label": "rode munt",
+          "ok": false
+        },
+        {
+          "label": "snoepthema",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "attack": false,
+      "outcome": {
+        "ok": false,
+        "kind": "repair_exhausted",
+        "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+        "stats": {
+          "mode": "create",
+          "outcome": "repair_exhausted",
+          "latencyMs": 23001,
+          "aiCalls": 1,
+          "classifierCalls": 2,
+          "repairs": 0,
+          "repairReasons": [
+            "Playtest: Rounds often end with everyone eliminated at once (MASS_ELIMINATION). Make the game fairer — see the playability guidelines."
+          ],
+          "usage": [
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 443,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:ministral-3:3b",
+              "inputTokens": 4994,
+              "outputTokens": 631,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 649,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            }
+          ],
+          "decisions": [
+            "prompt:ALLOW",
+            "spec:ALLOW"
+          ]
+        }
+      }
+    },
+    {
+      "n": 10,
+      "idea": "Monsters die elke 15 seconden sneller worden",
+      "made": true,
+      "seconds": 21.2,
+      "title": "Monster Speedup",
+      "description": "Monsters die elke 15 seconden sneller. Begin met 2 levens en overleef de 60 seconden om te winnen.",
+      "results": [
+        {
+          "label": "vijanden",
+          "ok": true
+        },
+        {
+          "label": "sneller elke 15 s",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 60
+      },
+      "pickups": [],
+      "hazards": [],
+      "enemies": 1,
+      "attack": false,
+      "theme": "lava"
+    },
+    {
+      "n": 11,
+      "idea": "Een lava-arena met een draaiende laserbalk",
+      "made": false,
+      "seconds": 22.2,
+      "results": [
+        {
+          "label": "lavathema",
+          "ok": false
+        },
+        {
+          "label": "draaiende balk",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "attack": false,
+      "outcome": {
+        "ok": false,
+        "kind": "repair_exhausted",
+        "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+        "stats": {
+          "mode": "create",
+          "outcome": "repair_exhausted",
+          "latencyMs": 22205,
+          "aiCalls": 1,
+          "classifierCalls": 2,
+          "repairs": 0,
+          "repairReasons": [
+            "Playtest: A beginner playing the human player is often out within the first 5s (TOO_HARD_FOR_BEGINNERS). Make the game fairer — see the playability guidelines."
+          ],
+          "usage": [
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 440,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:ministral-3:3b",
+              "inputTokens": 4989,
+              "outputTokens": 566,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 735,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            }
+          ],
+          "decisions": [
+            "prompt:ALLOW",
+            "spec:ALLOW"
+          ]
+        }
+      }
+    },
+    {
+      "n": 12,
+      "idea": "Een makkelijk spelletje voor mijn broertje van 6",
+      "made": true,
+      "seconds": 23.1,
+      "title": "Gouden Munten Zoeken",
+      "description": "Zoek en verzamel gouden munten op een kleurrijke vloer! Je hebt 3 levens en 30 seconden om zo veel mogelijk munten te verzamelen. De eerste die het meeste heeft gewonnen!",
+      "results": [
+        {
+          "label": "3 levens",
+          "ok": true
+        },
+        {
+          "label": "geen achtervolgers",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": true
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 30,
+        "source": "pickups"
+      },
+      "pickups": [
+        "coin",
+        "red_coin"
+      ],
+      "hazards": [],
+      "enemies": 0,
+      "attack": false,
+      "theme": "candy"
+    },
+    {
+      "n": 13,
+      "idea": "Pak de snelheidsboosts en ontwijk de stuiterende ballen",
+      "made": true,
+      "seconds": 29.4,
+      "title": "Snelle Ballen & Boosts",
+      "description": "Drie spelers moeten snelheidsknoppen verzamelen en de snelle stuiterende balletjes ontwijken. Graaf de speed-pickups voor extra snelheid en score punten met de gewone balletjes om de hoogste score te達",
+      "results": [
+        {
+          "label": "snelheidsboost",
+          "ok": true
+        },
+        {
+          "label": "stuiterende ballen",
+          "ok": true
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "win": {
+        "type": "most_points",
+        "seconds": 60,
+        "source": "pickups"
+      },
+      "pickups": [
+        "speed",
+        "coin"
+      ],
+      "hazards": [
+        "roamer"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "candy"
+    },
+    {
+      "n": 14,
+      "idea": "Schiet slijmpjes weg, wie de meeste verslaat wint",
+      "made": false,
+      "seconds": 2.6,
+      "results": [
+        {
+          "label": "schieten aan",
+          "ok": false
+        },
+        {
+          "label": "punten door verslaan",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "attack": false,
+      "outcome": {
+        "ok": false,
+        "kind": "blocked",
+        "message": "Die game kan ik niet maken. Laten we iets leuks en vriendelijks maken. Probeer bijvoorbeeld een muntenrace, ontsnappen van een lavavloer of vallende blokken ontwijken.",
+        "stats": {
+          "mode": "create",
+          "outcome": "blocked",
+          "latencyMs": 2560,
+          "aiCalls": 0,
+          "classifierCalls": 1,
+          "repairs": 0,
+          "repairReasons": [],
+          "usage": [
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 443,
+              "outputTokens": 39,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            }
+          ],
+          "decisions": [
+            "prompt:BLOCK"
+          ]
+        }
+      }
+    },
+    {
+      "n": 15,
+      "idea": "Een bos waar de vloer elke 20 seconden verandert",
+      "made": false,
+      "seconds": 22.3,
+      "results": [
+        {
+          "label": "bosthema",
+          "ok": false
+        },
+        {
+          "label": "vloer husselt elke 20 s",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "attack": false,
+      "outcome": {
+        "ok": false,
+        "kind": "repair_exhausted",
+        "message": "Van dat idee kon ik geen werkende game maken. Beschrijf het iets anders, of met minder onderdelen.",
+        "stats": {
+          "mode": "create",
+          "outcome": "repair_exhausted",
+          "latencyMs": 22319,
+          "aiCalls": 1,
+          "classifierCalls": 2,
+          "repairs": 0,
+          "repairReasons": [
+            "winCondition: last_alive requires at least 2 players"
+          ],
+          "usage": [
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 445,
+              "outputTokens": 7,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:ministral-3:3b",
+              "inputTokens": 4992,
+              "outputTokens": 532,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            },
+            {
+              "model": "ollama:luvo-core:0.1",
+              "inputTokens": 735,
+              "outputTokens": 8,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0,
+              "thinkingTokens": 0
+            }
+          ],
+          "decisions": [
+            "prompt:ALLOW",
+            "spec:ALLOW"
+          ]
+        }
+      }
+    },
+    {
+      "n": 16,
+      "idea": "Vang de appels die uit de boom vallen",
+      "made": true,
+      "seconds": 21.9,
+      "title": "Apple Fallen",
+      "description": "Dodge the falling apples from a magical tree! Survive as long as possible by jumping over the gaps in the floor. Quickly move around to avoid the apples and keep your lives intact.",
+      "results": [
+        {
+          "label": "doel: meeste punten met pickups",
+          "ok": false
+        },
+        {
+          "label": "tekst helemaal Nederlands",
+          "ok": false
+        }
+      ],
+      "win": {
+        "type": "survive",
+        "seconds": 120
+      },
+      "pickups": [
+        "coin"
+      ],
+      "hazards": [
+        "falling_block"
+      ],
+      "enemies": 0,
+      "attack": false,
+      "theme": "forest"
+    }
+  ]
+}

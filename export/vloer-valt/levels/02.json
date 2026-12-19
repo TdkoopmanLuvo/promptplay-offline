@@ -1,0 +1,65 @@
+{
+  "specVersion": "0.1",
+  "seed": 12345,
+  "meta": {
+    "title": "Icy Collapse",
+    "description": "In this icy arena, the floor randomly reshuffles, and a slow saw roams around. Collect as many coins as you can before the floor disappears too much."
+  },
+  "arena": {
+    "width": 12,
+    "height": 12,
+    "initialFloor": "rings",
+    "theme": "ice"
+  },
+  "players": {
+    "count": 2,
+    "controllers": [
+      "human",
+      "bot"
+    ],
+    "moveSpeed": 4,
+    "lives": 2,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 30
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "random",
+        "fraction": 0.15
+      }
+    }
+  ],
+  "hazards": [
+    {
+      "kind": "sweeper",
+      "speed": 1,
+      "count": 1
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "coin",
+      "spawnEverySec": 10,
+      "max": 5
+    }
+  ],
+  "enemies": [],
+  "winCondition": {
+    "type": "most_points",
+    "seconds": 60,
+    "source": "pickups"
+  },
+  "round": {
+    "maxDurationSec": 60,
+    "countdownSec": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "specVersion": "0.1",
+  "seed": 20412,
+  "meta": { "title": "Glibberige IJsbaan", "description": "Glij over het ijs en ontwijk de rollende sneeuwballen. Pas op: dun ijs breekt als je er te vaak overheen gaat. Overleef 45 seconden." },
+  "arena": { "width": 14, "height": 12, "initialFloor": "solid", "theme": "ice", "weakIce": { "tiles": 14, "crossings": 3 } },
+  "players": { "count": 2, "controllers": ["human", "bot"], "moveSpeed": 4, "lives": 3, "abilities": ["jump"], "movement": "skate" },
+  "events": [ { "trigger": { "at": 20 }, "warningSec": 2, "action": { "kind": "hazard.spawn", "hazard": "roamer", "count": 1 } } ],
+  "hazards": [ { "kind": "roamer", "speed": 2, "count": 1 } ],
+  "pickups": [ { "kind": "shield", "spawnEverySec": 12, "max": 1 } ],
+  "enemies": [],
+  "winCondition": { "type": "survive", "seconds": 45 },
+  "round": { "maxDurationSec": 45, "countdownSec": 3 }
+}

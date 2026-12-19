@@ -1,0 +1,28 @@
+:root { --bg: #0f0d1a; --surface: #1b1830; --text: #f1eefc; --muted: #a9a3c8; --border: #2f2a52; --accent: #ef6c96; --accent-text: #ffffff; color-scheme: dark; }
+body { background: var(--vv-page, radial-gradient(1200px 600px at 50% -10%, #2a1f55 0%, #0f0d1a 60%)) fixed; }
+.vv { max-width: 980px; margin: 0 auto; padding: 10px 14px 40px; }
+.vv-head { display: flex; align-items: center; justify-content: space-between; }
+.vv-head h1 { margin: 6px 0; font-size: 30px; letter-spacing: 1px; font-weight: 900; text-transform: uppercase; background: var(--vv-title, linear-gradient(90deg, #ffd166, #ef6c96, #8f8cff)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.vv-lang { font-weight: 700; padding: 6px 10px; border-radius: 8px; background: var(--surface); color: var(--text); border: 1px solid var(--border); cursor: pointer; }
+.vv-lead { font-size: 17px; }
+.vv-primary { background: var(--accent); color: var(--accent-text); border: 0; font-weight: 800; padding: 10px 18px; border-radius: 12px; cursor: pointer; box-shadow: 0 0 18px var(--vv-glow, rgba(239, 108, 150, 0.45)); }
+.vv-big { font-size: 22px; padding: 14px 34px; margin: 6px 0 16px; }
+.vv-levels { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.vv-levels button { width: 100%; padding: 10px 0; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+.vv-levels button:disabled { opacity: 0.4; cursor: default; }
+.vv-n { font-size: 22px; font-weight: 900; }
+.vv-best { font-size: 12px; color: var(--muted); }
+.vv-total { font-weight: 700; }
+.vv-small { font-size: 12px; color: var(--muted); margin-top: 18px; }
+.vv-small a { color: var(--muted); }
+.vv-levelbar { margin: 4px 0 8px; font-weight: 700; }
+.vv-link { background: none; border: 0; color: #ffd166; cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
+.vv-result { margin-top: 12px; padding: 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); text-align: center; }
+.vv-points { font-size: 30px; font-weight: 900; margin: 0 0 4px; color: #ffd166; }
+.vv-actions { display: flex; gap: 10px; justify-content: center; }
+.vv-actions button { padding: 10px 18px; border-radius: 12px; cursor: pointer; font-weight: 700; }
+.vv-actions button:not(.vv-primary) { background: transparent; color: var(--text); border: 1px solid var(--border); }
+/* Fit the whole arena in the visible window (itch.io embed, small laptops, phones). */
+.vv .game-stage canvas { width: auto !important; height: auto; max-width: 100%; max-height: calc(100vh - 150px); max-height: calc(100dvh - 150px); }
+.vv-controls { color: var(--muted); font-size: 14px; margin: 0 0 4px; }
+.vv-cta { display: inline-block; margin-top: 14px; padding: 10px 18px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 800; text-decoration: none; }

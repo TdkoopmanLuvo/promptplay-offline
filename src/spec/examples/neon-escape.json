@@ -1,0 +1,83 @@
+{
+  "specVersion": "0.1",
+  "seed": 7341,
+  "meta": {
+    "title": "Neon Escape",
+    "description": "Dash away from pursuing drones and survive 45 seconds. More drones arrive as the round goes on. Grab a shield when you need it."
+  },
+  "arena": {
+    "width": 14,
+    "height": 14,
+    "initialFloor": "solid",
+    "theme": "neon"
+  },
+  "players": {
+    "count": 1,
+    "controllers": [
+      "human"
+    ],
+    "moveSpeed": 5,
+    "lives": 3,
+    "abilities": [
+      "dash"
+    ]
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 20
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "enemy.spawn",
+        "tier": "strong",
+        "count": 1
+      }
+    },
+    {
+      "trigger": {
+        "every": 10
+      },
+      "warningSec": 1,
+      "action": {
+        "kind": "enemy.spawn",
+        "tier": "normal",
+        "count": 1
+      }
+    }
+  ],
+  "hazards": [],
+  "pickups": [
+    {
+      "kind": "shield",
+      "spawnEverySec": 15,
+      "max": 1
+    }
+  ],
+  "enemies": [
+    {
+      "tier": "normal",
+      "behavior": "chase",
+      "target": "human",
+      "speed": 1.8,
+      "health": 1,
+      "count": 2
+    },
+    {
+      "tier": "strong",
+      "behavior": "chase",
+      "target": "human",
+      "speed": 1.4,
+      "health": 3,
+      "count": 0
+    }
+  ],
+  "winCondition": {
+    "type": "survive",
+    "seconds": 45
+  },
+  "round": {
+    "maxDurationSec": 45,
+    "countdownSec": 3
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "specVersion": "0.1",
+  "seed": 12345,
+  "meta": {
+    "title": "Snoep Arena",
+    "description": "The floor shifts and falls away. Coins appear frequently, and one chasing enemy keeps you on your toes. Compete against computer players in a 45-second round."
+  },
+  "arena": {
+    "width": 12,
+    "height": 12,
+    "initialFloor": "checker",
+    "theme": "neon"
+  },
+  "players": {
+    "count": 1,
+    "controllers": [
+      "human"
+    ],
+    "moveSpeed": 4,
+    "lives": 3,
+    "abilities": [
+      "jump",
+      "dash"
+    ],
+    "attack": null
+  },
+  "events": [
+    {
+      "trigger": {
+        "every": 10
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "floor.collapse",
+        "pattern": "outside_in",
+        "fraction": 0.15
+      }
+    },
+    {
+      "trigger": {
+        "every": 15
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "modify",
+        "target": "pickup.spawnEverySec",
+        "subject": "coin",
+        "op": "multiply",
+        "value": 0.8
+      }
+    },
+    {
+      "trigger": {
+        "every": 20
+      },
+      "warningSec": 2,
+      "action": {
+        "kind": "enemy.spawn",
+        "tier": "normal",
+        "count": 1
+      }
+    }
+  ],
+  "hazards": [],
+  "pickups": [
+    {
+      "kind": "coin",
+      "spawnEverySec": 2,
+      "max": 5
+    }
+  ],
+  "enemies": [
+    {
+      "tier": "normal",
+      "behavior": "chase",
+      "target": "human",
+      "speed": 1.8,
+      "health": 1,
+      "count": 1
+    }
+  ],
+  "winCondition": {
+    "type": "survive",
+    "seconds": 45
+  },
+  "round": {
+    "maxDurationSec": 45,
+    "countdownSec": 3
+  }
+}
